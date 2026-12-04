@@ -1,0 +1,1 @@
+# AI_lab_1.Nikolay_Osipenko_932420
